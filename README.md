@@ -2,7 +2,7 @@
 
 <p align="center">
 
-<img src="./public/preview.png" alt="Portfolio Banner" width="100%" />
+
 
 </p>
 
