@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#050816"/>
+  <path d="M0 520 C220 410 380 670 590 515 C780 375 930 430 1200 270 V630 H0Z" fill="#10233c"/>
+  <path d="M0 390 C210 280 380 500 620 325 C820 180 970 260 1200 120" fill="none" stroke="#63e6be" stroke-width="7" opacity=".55"/>
+  <text x="80" y="255" fill="#fff" font-family="Arial, sans-serif" font-size="86" font-weight="800">Shivam Raj</text>
+  <text x="86" y="340" fill="#b8c5d6" font-family="Arial, sans-serif" font-size="34">Software Engineer • AI/ML • Full Stack</text>
+</svg>
